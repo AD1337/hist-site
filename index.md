@@ -34,6 +34,9 @@ layout: home
 ## We empower you to tell your own story
  Premade stories are not for us. We like to tell our own stories by interacting with the game's systems. As such, our games offer you tools to tell your own stories. The narrative emerges from the mechanics.
 
+## No player-facing AI (LLMs)
+ All our art, music, writing and design is made by humans (like me!). We value human creativity and we value YOU as a player. We care about the experience you have while you play, and want you to get immersed in and enjoy the cool ideas we had, and our (human) execution of those ideas. AI is used on the technical side to assist with coding, but even then it's not "vibe coding"; most of our code is human-written and all of it is human-reviewed.
+
 ## Generous DLC policy
  Look, we haven't even released a Hist game yet, so we don't know if we will ever release DLC (*downloadable content*). But if we do, we don't want you to feel like you *need* DLC in order to have a complete experience. Newcomers shouldn't get a *skeleton* of a game. So the vast majority of features and content will come with free updates, and buying DLC will be an *optional* way to support the devs. You should get DLC because you want to support future development and show your appreciation, not because of a paywall that blocks you out of mechanics and content. Any DLC will be light on extra content, with the bulk of it coming as a free update for everyone.
 
